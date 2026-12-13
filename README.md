@@ -30,8 +30,7 @@ claude mcp add --transport http osmo-receptionist https://api.getosmo.app/mcp/re
 
 More clients: [`skills/osmo-ai-receptionist/SKILL.md`](skills/osmo-ai-receptionist/SKILL.md).
 
-Needs the OsmO app (https://getosmo.app/app) with a plan and call forwarding on. To have your AI
-place calls to businesses and other numbers, see
+Sign in with your OsmO account. Inbound calls require an eligible [OsmO Receptionist plan](https://getosmo.app/ai-receptionist/). To have your AI place calls to businesses and other numbers, see
 [OsmO Phone Calls](https://github.com/getosmo/osmo-ai-plugins).
 
 Terms: https://getosmo.app/terms · Privacy: https://getosmo.app/privacy · License: MIT
