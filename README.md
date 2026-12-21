@@ -5,7 +5,7 @@
   <a href="https://registry.modelcontextprotocol.io/v0.1/servers/app.getosmo%2Fai-receptionist/versions/latest"><img alt="MCP Registry: app.getosmo/ai-receptionist" src="https://img.shields.io/badge/MCP_Registry-app.getosmo%2Fai--receptionist-blue"></a>
 </p>
 
-**Tested by BBC News (Dec 2026).** BBC News cyber correspondent Joe Tidy wrote: "I tested one called OsmO which works as a plugin through ChatGPT."
+**Tested by BBC News (Dec 2026).** In ["I asked an AI bot to make my phone calls. Here's what happened"](https://www.bbc.com/news/articles/cm0eve81dlxro), BBC News cyber correspondent Joe Tidy wrote: "I tested one called OsmO which works as a plugin through ChatGPT."
 
 An AI phone receptionist and answering service for your own number, run from your AI app
 (Claude, ChatGPT, Cursor, Grok, Codex, OpenClaw, Hermes and any MCP client).
